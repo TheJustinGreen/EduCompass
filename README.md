@@ -4,10 +4,11 @@ EduCompass is a premium web platform designed to help South African matrics navi
 
 ## 🚀 Features
 
-- **Institution Search**: Find universities and colleges offering specific programs (e.g., Psychology, Engineering).
-- **Funding Integration**: View funding opportunities displayed side-by-side with search results.
-- **Smart Filtering**: Filter by qualification type (Degree, Diploma) and cost (Paid, Free, Student Loan).
-- **Premium Design**: A modern, responsive interface built with glassmorphism and vibrant aesthetics.
+-   **Comprehensive Institution Database:** Detailed listings for top South African universities (UCT, Wits, Stellenbosch, UNISA, CPUT) and colleges.
+-   **Smart Search:** Find programs by searching for careers (e.g., "Doctor" finds "MBChB", "Builder" finds "Civil Engineering").
+-   **Intelligent Suggestions:** Get recommendations for related fields (e.g., searching "Computer Science" suggests "Robotics").
+-   **Funding Finder:** Discover bursaries, scholarships, and student loans.
+-   **Mobile Optimized:** A streamlined experience on all devices.
 
 ## 🛠️ getting Started
 

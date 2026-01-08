@@ -19,11 +19,13 @@ export interface Institution {
     programs: Program[];
 }
 
+export type FundingType = 'Bursary' | 'Scholarship' | 'Student Loan';
+
 export interface Funding {
     id: string;
     name: string;
     provider: string;
-    type: 'Bursary' | 'Scholarship' | 'Student Loan';
+    type: FundingType;
     amount?: string; // e.g. "Full tuition", "R50,000"
     link: string;
     applicableFields: string[]; // List of fields or "All"

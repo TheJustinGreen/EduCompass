@@ -39,5 +39,33 @@ export const fundingOpportunities: Funding[] = [
         amount: 'Tuition + Accommodation',
         link: 'https://www.fnb.co.za',
         applicableFields: ['All']
+    },
+    {
+        id: 'student-loan-nedbank',
+        name: 'Nedbank Student Loan',
+        provider: 'Nedbank',
+        type: 'Student Loan',
+        amount: 'Tuition + Study Material',
+        link: 'https://www.nedbank.co.za',
+        applicableFields: ['All']
+    },
+    {
+        id: 'allan-gray',
+        name: 'Allan Gray Fellowship',
+        provider: 'Allan Gray Orbis Foundation',
+        type: 'Scholarship',
+        amount: 'Full Cost + Development',
+        link: 'https://www.allangrayorbis.org',
+        applicableFields: ['Commerce', 'Engineering', 'Science', 'Law', 'Humanities'],
+        closingDate: '2025-10-31'
+    },
+    {
+        id: 'fundi-loan',
+        name: 'Fundi Educational Loan',
+        provider: 'Fundi',
+        type: 'Student Loan',
+        amount: 'Tuition + Tech + Acc',
+        link: 'https://www.fundi.co.za',
+        applicableFields: ['All']
     }
 ];

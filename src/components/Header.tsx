@@ -8,9 +8,7 @@ export const Header = () => {
                     EduCompass
                 </div>
                 <nav className="nav">
-                    <a href="#" className="nav-link">Home</a>
-                    <a href="#institutions" className="nav-link">Institutions</a>
-                    <a href="#funding" className="nav-link">Funding</a>
+                    {/* Navigation links removed for single page app feel */}
                 </nav>
             </div>
         </header>

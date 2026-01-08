@@ -9,16 +9,29 @@ describe('App', () => {
         expect(screen.getByPlaceholderText(/What do you want to study/i)).toBeInTheDocument();
     });
 
-    it('filters institutions based on search', () => {
+    it('performs smart search (e.g. searching "Doctor" finds Medicine)', () => {
         render(<App />);
         const searchInput = screen.getByPlaceholderText(/What do you want to study/i);
         const searchBtn = screen.getByRole('button', { name: /Search/i });
 
-        fireEvent.change(searchInput, { target: { value: 'Psychology' } });
+        fireEvent.change(searchInput, { target: { value: 'Doctor' } });
         fireEvent.click(searchBtn);
 
-        expect(screen.getByText(/Results for "Psychology"/i)).toBeInTheDocument();
-        // Assuming UCT is in the list and offers Psychology
+        // Should find UCT (offers Medicine)
         expect(screen.getByText(/University of Cape Town/i)).toBeInTheDocument();
+        // Should show "MBChB" (Top Match)
+        expect(screen.getByText(/MBChB \(Medicine/i)).toBeInTheDocument();
+    });
+
+    it('shows suggestions for related fields', () => {
+        render(<App />);
+        const searchInput = screen.getByPlaceholderText(/What do you want to study/i);
+        const searchBtn = screen.getByRole('button', { name: /Search/i });
+
+        fireEvent.change(searchInput, { target: { value: 'Doctor' } });
+        fireEvent.click(searchBtn);
+
+        // Check for "You might also like" section
+        expect(screen.getByText(/You might also like/i)).toBeInTheDocument();
     });
 });
