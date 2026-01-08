@@ -1,0 +1,73 @@
+.funding-card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #ffffff 0%, #f3f4f6 100%);
+    border: 1px solid white;
+}
+
+.funding-header {
+    margin-bottom: 1.5rem;
+}
+
+.funding-type {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--primary-color);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.funding-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.funding-provider {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.funding-amount {
+    background: white;
+    padding: 0.75rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 1rem;
+    border: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.amount-label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.amount-value {
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.funding-fields {
+    margin-bottom: 1.5rem;
+    flex: 1;
+}
+
+.fields-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.fields-list {
+    font-size: 0.95rem;
+    margin-top: 0.25rem;
+}
+
+.funding-btn {
+    width: 100%;
+}
